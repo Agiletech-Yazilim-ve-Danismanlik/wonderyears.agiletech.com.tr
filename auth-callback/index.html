@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Wonder Years'a dönülüyor…</title>
+<meta name="theme-color" content="#D3E4DB">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  body { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(180deg, #E1EDE6, var(--bg)); padding: 24px; }
+  .box { max-width: 460px; text-align: center; }
+  .box img { width: 84px; height: 84px; margin: 0 auto 20px; }
+  .box .store-row { justify-content: center; margin-top: 18px; }
+</style>
+</head>
+<body>
+<!--
+  E-posta bağlantılarının (kayıt doğrulama, şifre sıfırlama) döndüğü köprü sayfa.
+  Uygulama yüklüyse iOS Universal Link / Android App Link bu adresi doğrudan uygulamada açar
+  ve bu sayfa hiç görünmez. Açılmazsa sayfa, bağlantıdaki parametreleri koruyarak
+  wonderyears://auth-callback adresini dener; olmazsa mağaza bağlantılarını gösterir.
+  Bağlantıdaki anahtarlar hiçbir yere gönderilmez ve kaydedilmez.
+-->
+<main class="box">
+  <img src="../assets/logo.svg" alt="Wonder Years">
+  <h1 style="font-size:1.8rem">Wonder Years açılıyor…</h1>
+  <p id="msg" style="color:var(--ink-soft)">Uygulama birkaç saniye içinde açılmazsa aşağıdaki düğmeye dokunun.</p>
+  <p><a id="open" class="btn btn-primary" href="wonderyears://auth-callback">Uygulamada aç</a></p>
+  <div id="stores" hidden>
+    <p style="color:var(--ink-soft);margin-top:24px">Uygulama bu cihazda yüklü değil mi? Wonder Years'ı indirin, ardından e-postadaki bağlantıyı yeniden açın.</p>
+    <div class="store-row">
+      <a class="store" href="#" aria-disabled="true"><span><small>Çok yakında</small><b>App Store</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.wonderyears.babymilestones"><span><small>Çok yakında</small><b>Google Play</b></span></a>
+    </div>
+  </div>
+  <p style="margin-top:28px;font-size:.9rem"><a href="../">Ana sayfa</a> · <a href="../destek.html">Destek</a></p>
+</main>
+<script>
+(function () {
+  var target = 'wonderyears://auth-callback' + window.location.search + window.location.hash;
+  document.getElementById('open').setAttribute('href', target);
+  var opened = false;
+  document.addEventListener('visibilitychange', function () { if (document.hidden) opened = true; });
+  // Masaüstünde uygulama açılamaz; doğrudan bilgi ver.
+  var mobile = /iphone|ipad|ipod|android/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (mobile) {
+    window.location.replace(target);
+  } else {
+    document.getElementById('msg').textContent = 'Bu bağlantıyı Wonder Years’ın yüklü olduğu telefonunuzda açın.';
+  }
+  setTimeout(function () { if (!opened) document.getElementById('stores').hidden = false; }, mobile ? 1800 : 0);
+})();
+</script>
+</body>
+</html>
