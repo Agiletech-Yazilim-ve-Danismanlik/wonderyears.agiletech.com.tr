@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["APPLE_TEAM_ID.com.wonderyears.babymilestones"],
+        "components": [
+          { "/": "/auth-callback", "comment": "E-posta doğrulama ve şifre sıfırlama bağlantıları" },
+          { "/": "/auth-callback/*" }
+        ]
+      }
+    ]
+  }
+}

@@ -8,7 +8,4 @@
   }
   var year = document.querySelectorAll('[data-year]');
   for (var i = 0; i < year.length; i++) year[i].textContent = String(new Date().getFullYear());
-  // Henüz yayında olmayan mağaza düğmeleri bir yere gitmesin.
-  var stores = document.querySelectorAll('.store[aria-disabled="true"]');
-  for (var j = 0; j < stores.length; j++) stores[j].addEventListener('click', function (e) { e.preventDefault(); });
 })();
