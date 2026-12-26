@@ -73,6 +73,7 @@
 
         <h2 id="sorumlu">2. Veri sorumlusu</h2>
         <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) kapsamında veri sorumlusu:</p>
+        <div class="table-scroll">
         <table>
           <tr><th style="width:34%">Unvan</th><td>Agiletech Yazılım ve Danışmanlık Limited Şirketi</td></tr>
           <tr><th>Adres</th><td>Maslak Mah. AOS 55. Sk. 42 Maslak B Blok No:4 İç Kapı No: 542 Sarıyer / İSTANBUL</td></tr>
@@ -80,6 +81,7 @@
           <tr><th>Ticaret sicil</th><td>İstanbul Ticaret Sicil Müdürlüğü, 1035838</td></tr>
           <tr><th>E-posta</th><td><a href="mailto:info@agiletech.com.tr">info@agiletech.com.tr</a></td></tr>
         </table>
+        </div>
         <p>Bu metinde “biz”, “Wonder Years” veya “Şirket” ifadeleri veri sorumlusunu; “uygulama” ifadesi iOS ve Android için sunulan Wonder Years – Baby Milestones mobil uygulamasını anlatır.</p>
 
         <h2 id="veriler">3. İşlenen kişisel veriler</h2>
@@ -87,15 +89,15 @@
         <table>
           <thead><tr><th>Kategori</th><th>Veriler</th><th>Nereden</th></tr></thead>
           <tbody>
-            <tr><td>Kimlik ve iletişim</td><td>Görünen adınız, e-posta adresiniz</td><td>Sizden, kayıt sırasında</td></tr>
+            <tr><td>Kimlik ve iletişim</td><td>Görünen adınız, e-posta adresiniz, uygulama dili (e-postaları doğru dilde göndermek için)</td><td>Sizden, kayıt sırasında</td></tr>
             <tr><td>Hesap güvenliği</td><td>Şifreniz (yalnızca tek yönlü özetlenmiş/hashlenmiş olarak saklanır, biz dahil kimse okuyamaz), e-posta doğrulama ve şifre sıfırlama için gönderilen tek kullanımlık kodlar, oturum anahtarları</td><td>Sizden ve sistemden</td></tr>
             <tr><td>Açık rıza kaydı</td><td>Hamilelik ve sağlık anıları için açık rıza verdiğiniz tarih ve saat</td><td>Sizden</td></tr>
             <tr><td>Çocuk profili</td><td>Çocuğun adı, doğum tarihi veya tahmini doğum tarihi, profil fotoğrafı</td><td>Sizden</td></tr>
             <tr><td>Anılar ve mektuplar</td><td>Başlık, tarih, not, kategori, kilometre taşı bilgisi, fotoğraf, mektup metni ve imzası, kaydı kimin eklediği</td><td>Sizden ve albüme anı ekleme yetkisi verdiğiniz aile üyelerinden</td></tr>
             <tr><td>Aile paylaşımı</td><td>Davet edilen kişinin e-posta adresi ve rolü, davetin durumu (bekliyor, kabul edildi, reddedildi, süresi doldu), albüm üyelikleri</td><td>Sizden (davet eden) ve davet edilen kişinin yanıtından</td></tr>
             <tr><td>Teknik kayıtlar</td><td>Sunucu altyapısının güvenlik ve işletim için tuttuğu sınırlı kayıtlar (ör. istek zamanı, IP adresi, hata kayıtları)</td><td>Sistem tarafından, otomatik</td></tr>
-            <tr><td>Cihazdaki tercihler</td><td>Dil tercihi, fotoğraf hatırlatması ayarı ve planlanan yerel bildirimler, oturum bilgisi</td><td>Yalnızca cihazınızda tutulur, bize gönderilmez</td></tr>
-            <tr><td>Abonelik</td><td>Seçtiğiniz plan (aylık/yıllık), deneme süresi ve aboneliğin durumu (aktif, iptal edildi, süresi doldu), yenileme tarihi, mağazanın verdiği işlem kimliği, hesabınızın kullanıcı kimliği. Ödemeyi Apple App Store veya Google Play alır; kart ve ödeme bilgileriniz bize ulaşmaz.</td><td>Apple / Google, RevenueCat aracılığıyla</td></tr>
+            <tr><td>Cihazdaki tercihler</td><td>Fotoğraf hatırlatması ayarı ve planlanan yerel bildirimler, oturum bilgisi</td><td>Yalnızca cihazınızda tutulur, bize gönderilmez</td></tr>
+            <tr><td>Abonelik</td><td>Seçtiğiniz plan (aylık/yıllık), deneme süresi ve aboneliğin durumu (aktif, iptal edildi, süresi doldu), yenileme tarihi, mağazanın verdiği işlem kimliği, hesabınızın kullanıcı kimliği; RevenueCat bağlantısında işlenebilen teknik veriler (IP adresi, ülke, dil, cihaz bilgisi). Ödemeyi Apple App Store veya Google Play alır; kart ve ödeme bilgileriniz bize ulaşmaz.</td><td>Apple / Google, RevenueCat aracılığıyla</td></tr>
           </tbody>
         </table>
         </div>
@@ -137,15 +139,16 @@
         <p>Kişisel verilerinizi satmayız ve reklam amacıyla kimseyle paylaşmayız. Veriler yalnızca aşağıdaki durumlarda paylaşılır:</p>
         <ul>
           <li><strong>Sizin seçtiğiniz aile üyeleri:</strong> Bir albüme davet edip daveti kabul eden kişiler, rolüne göre o albümdeki çocuk profilini, anıları, mektupları ve fotoğrafları görebilir; düzenleyiciler anı ekleyip düzenleyebilir. Albüm üyeleri birbirinin görünen adını görebilir.</li>
-          <li><strong>Altyapı hizmet sağlayıcısı (veri işleyen):</strong> Uygulamanın veritabanı, kimlik doğrulama ve fotoğraf depolaması Supabase, Inc. altyapısında barındırılır. Veriler <strong>Japonya (Tokyo, ap-northeast-1)</strong> bölgesindeki sunucularda tutulur. Supabase verileri yalnızca bizim talimatımızla, hizmetin sunulması için işler.</li>
-          <li><strong>Abonelik altyapısı (veri işleyen):</strong> Uygulama içi satın alımlar RevenueCat, Inc. (ABD) altyapısıyla doğrulanır. RevenueCat'e yalnızca hesabınızın kullanıcı kimliği ile mağazadan gelen satın alma ve abonelik bilgileri iletilir; adınız, e-posta adresiniz, çocuk bilgileri ve anılarınız iletilmez.</li>
+          <li><strong>Altyapı hizmet sağlayıcısı (veri işleyen):</strong> Uygulamanın veritabanı, kimlik doğrulama ve fotoğraf depolaması Supabase (Supabase Pte. Ltd., Singapur ve grup şirketleri) altyapısında barındırılır. Veriler <strong>Japonya (Tokyo, ap-northeast-1)</strong> bölgesindeki sunucularda tutulur. Altyapının teknik kayıtları Avrupa Birliği'nde tutulabilir; destek ve içerik dağıtımı için başka ülkelerdeki sunucular da kullanılabilir. Supabase verileri yalnızca bizim talimatımızla, hizmetin sunulması için işler.</li>
+          <li><strong>Abonelik altyapısı (veri işleyen):</strong> Uygulama içi satın alımlar RevenueCat, Inc. (ABD) altyapısıyla doğrulanır. RevenueCat'e hesabınızın kullanıcı kimliği ile mağazadan gelen satın alma ve abonelik bilgileri iletilir; bağlantı sırasında IP adresi, ülke, dil ve cihaz bilgisi gibi teknik veriler de işlenebilir. Adınız, e-posta adresiniz, çocuk bilgileri ve anılarınız iletilmez.</li>
           <li><strong>E-posta gönderimi:</strong> Doğrulama kodu, şifre sıfırlama ve davet e-postaları, Şirketimizin kurumsal e-posta altyapısı üzerinden gönderilir.</li>
           <li><strong>Uygulama mağazaları:</strong> Uygulamanın indirilmesi, güncellenmesi ve satın alımlar Apple ve Google tarafından, kendi gizlilik politikalarına göre yürütülür.</li>
           <li><strong>Yetkili kurumlar:</strong> Yalnızca yasal bir zorunluluk olduğunda, yetkili kamu kurum ve kuruluşlarına, mevzuatın izin verdiği ölçüde.</li>
         </ul>
-        <p><strong>Yurt dışına aktarım:</strong> Altyapı sağlayıcımızın sunucuları Japonya'da bulunduğundan uygulamaya girdiğiniz veriler yurt dışına aktarılır; abonelik bilgileri ise RevenueCat aracılığıyla ABD'de işlenir. Bu ülkeler için Kişisel Verileri Koruma Kurulu'nun verdiği bir yeterlilik kararı bulunmadığından bu aktarımlar, KVKK m.9 uyarınca Kurul'un ilan ettiği standart sözleşme ile, yani uygun güvence sağlanarak yapılır. Aktarılan veriler, yukarıda sayılan veri kategorileri ve bu metindeki amaçlarla sınırlıdır.</p>
+        <p><strong>Yurt dışına aktarım:</strong> Altyapı sağlayıcımızın sunucuları Japonya'da bulunduğundan uygulamaya girdiğiniz veriler yurt dışına aktarılır; abonelik bilgileri ise RevenueCat aracılığıyla ABD'de işlenir. Bu ülkeler için Kişisel Verileri Koruma Kurulu'nun verdiği bir yeterlilik kararı bulunmamaktadır. Aktarım, hizmet sağlayıcılarımızla aramızdaki veri işleme sözleşmeleri kapsamında ve hizmeti sunmak için gerekli olduğu ölçüde yapılır. Aktarılan veriler, yukarıda sayılan veri kategorileri ve bu metindeki amaçlarla sınırlıdır.</p>
 
         <h2 id="izinler">7. Cihaz izinleri</h2>
+        <div class="table-scroll">
         <table>
           <thead><tr><th style="width:30%">İzin</th><th>Neden</th></tr></thead>
           <tbody>
@@ -154,6 +157,7 @@
             <tr><td>Bildirimler</td><td>Aylık ve yaş günü fotoğraf hatırlatmaları için. Hatırlatmalar cihazınızda planlanan yerel bildirimlerdir; bu amaçla sunucularımıza bir cihaz kimliği gönderilmez. Aile sekmesinden kapatabilirsiniz.</td></tr>
           </tbody>
         </table>
+        </div>
         <p>İzinleri istediğiniz zaman cihazınızın ayarlarından geri alabilirsiniz; bu durumda yalnızca ilgili özellik çalışmaz.</p>
         <p>Fotoğraflar yüklenmeden önce cihazınızda küçültülüp sıkıştırılır. Fotoğrafların içindeki gömülü bilgileri (ör. çekim yeri) hiçbir amaçla okumaz ve kullanmayız.</p>
 

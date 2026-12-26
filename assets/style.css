@@ -233,7 +233,7 @@ details > div p:last-child { margin-bottom: 0; }
 .toc a { text-decoration: none; color: var(--ink-soft); font-weight: 700; }
 .toc a:hover { color: var(--sage-dark); }
 @media (max-width: 900px) { .doc .wrap { grid-template-columns: 1fr; } .toc { position: static; background: var(--surface); padding: 18px 20px; border-radius: 16px; box-shadow: var(--shadow); } }
-.prose { max-width: 760px; }
+.prose { max-width: 760px; min-width: 0; }
 .prose h2 { font-size: 1.6rem; margin-top: 2.2em; scroll-margin-top: 90px; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { margin-top: 1.6em; }
