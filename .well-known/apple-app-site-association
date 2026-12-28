@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["APPLE_TEAM_ID.com.wonderyears.babymilestones"],
+        "appIDs": ["APPLE_TEAM_ID.tr.com.agiletech.wonderyears"],
         "components": [
           { "/": "/auth-callback", "comment": "E-posta doğrulama ve şifre sıfırlama bağlantıları" },
           { "/": "/auth-callback/*" }
