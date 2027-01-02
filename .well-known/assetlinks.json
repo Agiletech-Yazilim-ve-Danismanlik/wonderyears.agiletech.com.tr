@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "tr.com.agiletech.wonderyears",
-      "sha256_cert_fingerprints": ["PLAY_APP_SIGNING_SHA256_FINGERPRINT"]
+      "sha256_cert_fingerprints": ["37:08:68:ED:92:24:58:FF:0C:76:C3:9A:0E:6E:EF:63:94:47:ED:94:BD:33:0B:6A:0C:70:28:A6:68:23:38:66"]
     }
   }
 ]
